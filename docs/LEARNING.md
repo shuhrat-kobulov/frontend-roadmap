@@ -44,7 +44,7 @@ Levels are rough — most of these publish across a range.
 
 ### Courses & platforms
 
-- [Frontend Masters](https://frontendmasters.com/) — Workshop recordings from well-known practitioners, strongest on JavaScript and CSS fundamentals. [paid]
+- [Master.dev](https://master.dev/) — Formerly Frontend Masters. Workshop recordings from well-known practitioners, strongest on JavaScript and CSS fundamentals. [paid]
 - [Scrimba](https://scrimba.com/) — Lessons recorded as editable code rather than video, so you type inside the lesson itself. [freemium]
 - [egghead.io](https://egghead.io/) — Short, dense lessons for developers who want the technique without the preamble. [freemium]
 - [Total TypeScript](https://www.totaltypescript.com/) — Exercise-driven TypeScript from Matt Pocock; the essentials book and beginner tutorials are free, the pro workshops are not. [freemium]

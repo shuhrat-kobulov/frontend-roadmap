@@ -81,7 +81,7 @@ See also [Accessibility](ACCESSIBILITY.md) for WCAG and screen readers, and
 
 ## Deep dives
 
-- [BEM](https://getbem.com/introduction/) — Block Element Modifier naming, which earns its keep in codebases without components.
+- [BEM](https://en.bem.info/methodology/quick-start/) — Block Element Modifier naming, which earns its keep in codebases without components.
 - [HTML Boilerplate](https://www.matuzo.at/blog/html-boilerplate/) — Line-by-line walkthrough of a sane starting document.
 - [HTMHell Advent Calendar](https://www.htmhell.dev/adventcalendar/) — Yearly series of deep articles on HTML details.
 - [Content Categories](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Content_categories) — Rules for which elements may nest inside which. [advanced]

@@ -36,10 +36,14 @@ user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
 # .github/workflows/deploy-site.yml. Its pages do not exist until that workflow
 # has run at least once, and every internal link on it is generated from a single
 # page list, so lychee has nothing useful to say about them.
+#
+# The Unsplash homepage answers automated requests with a 401 bot challenge. Only
+# that one URL is excluded, so a 401 from any other site still counts as a failure.
 exclude = [
   '^https?://(www\.)?youtube\.com',
   '^https?://youtu\.be',
   '^https://shuhrat-kobulov\.github\.io/frontend-roadmap',
+  '^https://unsplash\.com/?$',
 ]
 
 # Never dial private/loopback/link-local addresses from CI.

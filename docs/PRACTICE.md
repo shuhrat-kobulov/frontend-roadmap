@@ -147,7 +147,7 @@ exists before your first senior interview rather than after it.
 
 - [GreatFrontEnd System Design](https://www.greatfrontend.com/system-design) — A worked framework for the round, with case studies on feeds, autocomplete, chat, and e-commerce. [freemium]
 - [Awesome Front End System Design](https://github.com/greatfrontend/awesome-front-end-system-design) — Curated engineering write-ups from companies that built the systems the round asks you to design.
-- [Frontend System Design](https://frontendmasters.com/courses/frontend-system-design/) — Course-length treatment of the same material, useful if you prefer being walked through it. [paid]
+- [Frontend System Design](https://master.dev/courses/frontend-system-design/) — Course-length treatment of the same material, useful if you prefer being walked through it. [paid]
 
 ### Take-homes and live coding
 

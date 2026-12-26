@@ -91,7 +91,6 @@ Flaticon's free tier requires a visible credit link.
 ### Figma resources
 
 - [Figma Community](https://www.figma.com/community) — Official source of UI kits, templates, and plugins, and the first place to look.
-- [Figma Crush](https://www.figmacrush.com/) — The biggest collection of free resources for Figma.
 
 ### AI-assisted design
 
