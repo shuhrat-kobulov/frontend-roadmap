@@ -77,7 +77,7 @@ See also [JavaScript](JAVASCRIPT.md) for the language underneath, and
 
 - [TypeScript Playground](https://www.typescriptlang.org/play/) — Run, share, and inspect types in the browser, with every compiler flag exposed.
 - [TypeScript Cheat Sheets](https://www.typescriptlang.org/cheatsheets/) — Official one-page sheets for types, interfaces, classes, and control flow.
-- [tsx](https://tsx.is/) — Runs a TypeScript file directly in Node, with no build step in front of it.
+- [tsx](https://tsx.hirok.io/) — Runs a TypeScript file directly in Node, with no build step in front of it.
 - [typescript-eslint](https://typescript-eslint.io/) — Lint rules that use type information rather than the syntax tree alone.
 - [Zod](https://zod.dev/) — Runtime schema validation that infers the static type from the schema.
 - [type-fest](https://github.com/sindresorhus/type-fest) — Collection of utility types the standard library leaves out.

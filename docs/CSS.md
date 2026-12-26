@@ -86,7 +86,7 @@ and [Performance](PERFORMANCE.md) for render cost and critical CSS.
 - [Open Props](https://open-props.style/) — Design tokens shipped as plain custom properties.
 - [Style Dictionary](https://styledictionary.com/) — Build one token source into CSS, iOS, and Android output.
 - [CUBE CSS](https://cube.fyi/) — Composition, utility, block, exception: a methodology that scales.
-- [BEM](https://getbem.com/introduction/) — Block element modifier naming, for codebases without components.
+- [BEM](https://en.bem.info/methodology/quick-start/) — Block element modifier naming, for codebases without components.
 - [Custom CSS Reset](https://www.joshwcomeau.com/css/custom-css-reset/) — Modern reset, with the reasoning for every rule.
 
 ## Practice
