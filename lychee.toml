@@ -39,11 +39,16 @@ user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
 #
 # The Unsplash homepage answers automated requests with a 401 bot challenge. Only
 # that one URL is excluded, so a 401 from any other site still counts as a failure.
+#
+# The levels.fyi homepage answers them with a 405, and the tpverstak.ru template
+# page times out from CI runners but loads elsewhere. Verify all three by hand.
 exclude = [
   '^https?://(www\.)?youtube\.com',
   '^https?://youtu\.be',
   '^https://shuhrat-kobulov\.github\.io/frontend-roadmap',
   '^https://unsplash\.com/?$',
+  '^https://www\.levels\.fyi/?$',
+  '^https://tpverstak\.ru/seo-html-template/?$',
 ]
 
 # Never dial private/loopback/link-local addresses from CI.

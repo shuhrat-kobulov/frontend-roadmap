@@ -173,7 +173,7 @@ problem, fewer people have hit it before you. Alpine and htmx are the other
 direction — no build step, no client framework, HTML doing more work.
 
 - [SolidJS](https://www.solidjs.com/) — JSX and React-like ergonomics with fine-grained reactivity and no virtual DOM.
-- [SolidStart](https://docs.solidjs.com/solid-start) — Solid's meta-framework, with routing, server functions, and the usual rendering modes.
+- [SolidStart](https://start.solidjs.com/) — Solid's meta-framework, with routing, server functions, and the usual rendering modes.
 - [Qwik](https://qwik.dev/) — Framework built around resumability, so a page becomes interactive without executing the app on load.
 - [Resumability](https://qwik.dev/docs/concepts/resumable/) — The core idea, and the clearest explanation of what it replaces. [advanced]
 - [Preact](https://preactjs.com/) — 3KB alternative with the same API as React, for when bundle size is the binding constraint.
